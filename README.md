@@ -1,4 +1,9 @@
 # Titanic Survival Prediction
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0%3a2193b0%2c100%3a6dd5ed&height=230&section=header&text=Titanic+Survival+Prediction&fontSize=38&fontColor=ffffff&fontAlignY=35&desc=Logistic+Regression+%7c+Classification+%7c+Kaggle&descSize=16&descAlignY=55&animation=fadeIn" alt="Titanic Survival Prediction project banner" width="100%" />
+</p>
+
+<p align="center"><em>Project-themed banner generated from an internet-hosted image service for a cleaner GitHub presentation.</em></p>
 
 A reproducible binary-classification notebook that predicts passenger survival with a scikit-learn preprocessing and Logistic Regression pipeline.
 
